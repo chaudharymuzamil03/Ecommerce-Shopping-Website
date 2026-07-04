@@ -152,18 +152,6 @@ Use **Live Server** in VS Code.
 
 ---
 
-# 📸 Screenshots
-
-Add screenshots of:
-
-- 🏠 Home Page
-- 🛍 Product Listing
-- 📦 Product Details
-- 🛒 Shopping Cart
-- 📱 Mobile Responsive View
-
----
-
 # 💡 Core Functionalities
 
 - Responsive Product Catalog
